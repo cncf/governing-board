@@ -22,4 +22,4 @@ All other matters shall be subject to the Governing Board’s standard processes
 
 ## Approval History
 
-Approved by the CNCF Governing Board on July 16, 2024  
+Approved by the CNCF Governing Board on July 16, 2024

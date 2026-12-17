@@ -18,4 +18,4 @@ This approval process is intended to facilitate streamlined timely review and ap
 
 **Approval History**
 
-Approved by the CNCF Governing Board on December 5, 2024\.  
+Approved by the CNCF Governing Board on December 5, 2024\.

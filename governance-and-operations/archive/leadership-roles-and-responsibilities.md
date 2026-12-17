@@ -29,4 +29,3 @@ The Chair serves as the **primary facilitator and neutral leader** of the GB. In
 ## 4\. Vice Chair(s) (Support and Continuity)
 
 One or more Vice Chairs ensure **governance continuity** and **share the leadership workload** by partnering closely with the Chair. In particular, the Vice Chair(s) help facilitate discussion ***between*** official GB meetings, via online communication channels (e.g., email) and in optional working sessions of the GB. Additionally, the Vice Chair(s) may fulfill all Chair responsibilities when the Chair is unavailable.
-
